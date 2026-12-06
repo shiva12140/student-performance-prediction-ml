@@ -32,7 +32,7 @@ st.markdown("---")
 @st.cache_resource
 def load_model_components():
     """Load model, preprocessor, and feature information."""
-    models_dir = Path("models")
+    models_dir = Path(__file__).parent / "models"
     
     try:
         # Try to load tuned model first, fallback to regular model

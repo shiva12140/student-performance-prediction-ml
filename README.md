@@ -340,7 +340,7 @@ This project is for educational purposes.
 
 ## 👤 Author
 
-Created as a complete ML engineering project demonstrating end-to-end machine learning workflows.
+Built by **Shiva** ([shiva12140](https://github.com/shiva12140)) — complete end-to-end ML engineering workflow.
 
 ---
 
